@@ -1,6 +1,8 @@
 # Hi there, I’m Pauli 👋
 [![GitHub stars](https://img.shields.io/github/stars/panie18/umbrel-community-app-store?style=social)](https://github.com/panie18/umbrel-community-app-store/stargazers)  
 [![Follow on Instagram](https://img.shields.io/badge/follow%20on-Instagram-%23E4405F?style=social&logo=instagram)](https://instagram.com/pauliii1807)
+[![Contact Me](mailto:paul@niederle.it)](mailto:paul@niederle.it)
+
 
 Welcome to my GitHub profile! I'm a student from Vienna, Austria and I love tech!
 ---
@@ -73,6 +75,7 @@ Welcome to my GitHub profile! I'm a student from Vienna, Austria and I love tech
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
   <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Swift-F05138?logo=swift&logoColor=white" alt="Swift"/>
 ---
 
 ✨ Thanks for visiting my profile!  

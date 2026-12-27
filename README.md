@@ -1,2 +1,3 @@
-hi I'm pauli and I like to code.
-email: paul@niederle.io
+hi i'm pauli and i like to code.
+
+email: [paul@niederle.io](mailto:paul@niederle.io)
